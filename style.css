@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  transition: background 0.4s ease-in-out;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  width: 60%;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.weather {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background: white;
+}
+
+.error {
+  color: red;
+}
+
+.hidden {
+  display: none;
+}
+
+/* LOADER */
+.loader {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid black;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  margin: 20px auto;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
